@@ -2,7 +2,7 @@
 
 Адаптивный одностраничный сайт с поддержкой светлой и тёмной темы, автоматическим переключением по системным настройкам и ручным управлением через UI.
 
-Репозиторий: [https://github.com](https://github.com/driada7223-star/slozhno-sosredotochitsya-fd.git)
+Репозиторий: https://github.com/driada7223-star/slozhno-sosredotochitsya-fd.git
 
 ## Цели проекта
 
